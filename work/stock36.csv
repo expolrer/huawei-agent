@@ -1,0 +1,37 @@
+层号（从下往上）,列号（正视从左往右）,商品,货位组,刚体编号,件数,资产库,模型名,净含量（mL）,单件满装质量（g）,质量依据,高度（mm）,底面原点到重心高度（mm）,静摩擦系数（与层板配对）,动摩擦系数（与层板配对）,单件碰撞体数量,液面随动
+1,1,柠檬饮料,0,000 / 001 / 002,3,NVIDIA SimReady,bottledDrink_d01,500,524.0,满装估算,198.3,80.39,0.39,0.29,9,是
+1,2,低糖汽水,1,003 / 004 / 005,3,NVIDIA SimReady,bottledDrink_e01,500,524.0,满装估算,233.1,93.97,0.39,0.29,9,是
+1,3,aquvia饮用水,2,006 / 007 / 008,3,NVIDIA SimReady,bottledWater_b01,500,524.0,满装估算,233.9,94.33,0.39,0.29,9,是
+1,4,SummitSip饮用水,3,009 / 010 / 011,3,NVIDIA SimReady,bottledWater_d01,500,524.0,满装估算,217.5,90.28,0.39,0.29,9,是
+1,5,Aquvya小瓶水,4,012 / 013 / 014,3,NVIDIA SimReady,bottledWater_h01,500,524.0,满装估算,215.6,89.9,0.39,0.29,9,是
+1,6,AquaHaus饮用水,5,015 / 016 / 017,3,NVIDIA SimReady,bottledWater_i01,500,524.0,满装估算,217.2,90.04,0.39,0.29,9,是
+1,7,Aquvya大瓶水,6,018 / 019 / 020,3,NVIDIA SimReady,bottledWater_k01,1000,1033.0,满装估算,252.2,100.42,0.39,0.29,9,是
+1,8,MountainWater小瓶水,7,021 / 022 / 023,3,NVIDIA SimReady,bottledWater_m01,330,354.0,满装估算,179.9,76.48,0.39,0.29,9,是
+1,9,全脂牛奶,8,024 / 025 / 026,3,ProjectSim SimReady,milk_carton,946,1009.0,满装估算,216.5,100.01,0.51,0.38,9,否
+1,10,橙汁,9,027 / 028 / 029,3,ProjectSim SimReady,juice_carton,1000,1076.0,满装估算,233.5,110.17,0.51,0.38,9,否
+1,11,Coles牛奶,10,030 / 031 / 032,3,Monash Supermarket,Milk,1000,1074.0,数据集称重,196.6,96.73,0.51,0.38,9,否
+1,12,Oatly燕麦饮,11,033 / 034 / 035,3,RoboBenchMart,oat_milk_oatly_rotated,1000,1055.0,满装估算,210.0,101.84,0.51,0.38,9,否
+2,1,喜力,12,036 / 037 / 038,3,ProjectSim YAM,heineken,330,526.0,同规格市售参考,223.2,83.06,0.55,0.4,10,是
+2,2,札幌,13,039 / 040 / 041,3,ProjectSim YAM,sapporo,330,550.0,同规格市售参考,227.2,84.24,0.55,0.4,10,是
+2,3,可口可乐,14,042 / 043 / 044,3,ProjectSim YAM,coke,330,355.0,同规格市售参考,122.7,58.81,0.45,0.35,2,否
+2,4,圣培露,15,045 / 046 / 047,3,ProjectSim YAM,pellegrino,750,1210.0,同规格市售参考,286.7,101.53,0.55,0.4,10,是
+2,5,Arcadian啤酒,16,048 / 049 / 050,3,NVIDIA SimReady,beerBottle_b01,330,516.0,满装估算,226.7,84.0,0.33,0.24,9,是
+2,6,Sunrise啤酒,17,051 / 052 / 053,3,NVIDIA SimReady,beerBottle_e01,355,565.0,满装估算,241.0,86.31,0.33,0.24,9,是
+2,7,Monster能量饮料,18,054 / 055 / 056,3,RoboBenchMart,monster_energy_drink_rotated,500,540.0,满装估算,176.0,87.88,0.32,0.24,9,否
+2,8,Lit能量饮料,19,057 / 058 / 059,3,RoboBenchMart,lit_energy_-_energy_drink_by_mikhail_litvin_rotated,500,535.0,满装估算,175.0,87.66,0.32,0.24,9,否
+2,9,Duff饮料,20,060 / 061 / 062,3,RoboBenchMart,duff_can_rotated,330,360.0,满装估算,118.0,58.14,0.32,0.24,9,否
+2,10,BlazePop汽水,21,063 / 064 / 065,3,NVIDIA SimReady,can_l01,250,270.0,满装估算,121.0,61.52,0.32,0.24,9,否
+2,11,Zepsi汽水,22,066 / 067 / 068,3,NVIDIA SimReady,can_m01,355,379.0,满装估算,121.2,60.05,0.32,0.24,9,否
+2,12,酱油,23,069 / 070 / 071,3,ProjectSim SimReady,soy_sauce_bottle,296,520.0,满装估算,214.3,79.46,0.36,0.26,9,是
+3,1,辣椒酱,24,072 / 073 / 074,3,ProjectSim SimReady,hot_sauce_bottle,148,288.0,满装估算,178.0,68.22,0.36,0.26,9,是
+3,2,鱼露,25,075 / 076 / 077,3,ProjectSim SimReady,fish_sauce_bottle,500,835.0,满装估算,274.3,104.01,0.36,0.26,9,是
+3,3,意大利香醋,26,078 / 079 / 080,3,ProjectSim SimReady,balsamic_vinegar_bottle,250,492.0,满装估算,197.2,78.05,0.36,0.26,9,是
+3,4,葵花籽油,27,081 / 082 / 083,3,ProjectSim SimReady,cooking_oil_bottle,1000,955.0,满装估算,261.9,109.1,0.36,0.26,9,是
+3,5,绿茶洗发水,28,084 / 085 / 086,3,ProjectSim SimReady,shampoo_bottle,400,455.0,满装估算,242.0,108.13,0.42,0.32,12,否
+3,6,柑橘洗手液,29,087 / 088 / 089,3,ProjectSim SimReady,liquid_hand_soap_jar,500,575.0,满装估算,181.0,60.37,0.42,0.32,12,是
+3,7,Coles护理液,30,090 / 091 / 092,3,Monash Supermarket,Intimate_Wash,,289.0,数据集称重,178.6,75.81,0.42,0.32,12,否
+3,8,妮维雅身体乳,31,093 / 094 / 095,3,RoboBenchMart,nivea_-_c_milk_oleo_de_amendoas_rotated,200,228.0,满装估算,176.0,81.6,0.42,0.32,12,否
+3,9,Coles洗洁精,32,096 / 097 / 098,3,Monash Supermarket,Dishwashing_Liquid,450,510.0,数据集称重,208.4,88.38,0.45,0.34,12,否
+3,10,洁厕剂,33,099 / 100 / 101,3,ProjectSim SimReady,toilet_bowl_cleaner,750,858.0,满装估算,308.2,130.41,0.45,0.34,12,否
+3,11,喷雾去渍剂,34,102 / 103 / 104,3,ProjectSim SimReady,laundry_stain_remover_bottle,500,587.0,满装估算,298.0,119.68,0.45,0.34,12,否
+3,12,带把手洗衣液,35,105 / 106 / 107,3,ProjectSim SimReady,laundry_detergent,946,1107.0,满装估算,254.7,109.55,0.45,0.34,18,否

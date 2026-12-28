@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.csv text eol=crlf
+*.sh text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+work/stock36.csv text eol=lf
