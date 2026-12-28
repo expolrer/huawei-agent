@@ -1,0 +1,1 @@
+{"base":"adapter/probe_depth_grasp_gravity_feed.py","sha256":"4bb546272fdb58bef53763da3ab79dc8e7f40a45bf9dbd1106a0c54c5084ca1b","versions":[{"sha256":"4bb546272fdb58bef53763da3ab79dc8e7f40a45bf9dbd1106a0c54c5084ca1b","observed":[[96,"2026-12-12","2026-12-12",1]],"file":"adapter/shelf_recovery29/frozen_fixture/probe_depth_grasp_gravity_feed.py"}]}

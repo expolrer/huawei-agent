@@ -1,0 +1,1 @@
+{"base":"adapter/shelf_recovery29/test_shape_skill.py","sha256":"c5791b7cce16e80d42a1c3a9a09d887c333ff1ff5f318b065329e2adb1dbc4e0","versions":[{"sha256":"9669fbb23d878b8481696fb6ae776b79f6d9446d3b4ebc7762dae20c4d900729","observed":[[96,"2026-12-15","2026-12-15",1]],"from":"c5791b7cce16e80d42a1c3a9a09d887c333ff1ff5f318b065329e2adb1dbc4e0","edits":[[6,1672,""],[1698,40,""]]}]}

@@ -1,0 +1,1 @@
+{"base":"adapter/front8_88/audit_carry_pose.py","sha256":"be76fb72637c97a5ff8e6247bb28736b2d255e95db95aca0f40a243c70610d64","versions":[{"sha256":"44ecbd62364527502a46a1d0af51022006fcd8198e812bef8c5243eaa992ddb8","observed":[[88,null,"2026-12-26",51]],"from":"be76fb72637c97a5ff8e6247bb28736b2d255e95db95aca0f40a243c70610d64","edits":[[25,11,""],[37,3,""]]}]}
