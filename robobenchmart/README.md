@@ -23,7 +23,7 @@ python robobenchmart/history/recover.py short_bottle_trial96.py
 python robobenchmart/history/recover.py short_bottle_trial96.py --sha HASH_PREFIX --output recovered_trial.py
 ```
 
-[版本索引](history/versions/)按模块名去重。`observed` 中每一项依次给出节点编号、最早和最晚的有效修改日期、同内容副本数。无可用时间时日期为 `null`。索引顺序只用于压缩，不表示开发先后。校验使用公开版本的 SHA-256。如需改动适配器，请在副本上开发，保留还原所需的基准源码。
+[浏览模块与版本索引](history/README.md)。`observed` 中每一项依次给出节点编号、最早和最晚的有效修改日期、同内容副本数。无可用时间时日期为 `null`。索引顺序只用于压缩，不表示开发先后。校验使用公开版本的 SHA-256。如需改动适配器，请在副本上开发，保留还原所需的基准源码。
 
 ## 复现条件
 
