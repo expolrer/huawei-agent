@@ -18,4 +18,5 @@ jobs:
       - name: Reproduce tables from recorded outcomes
         run: |
           python3 reports/pick/view10.py
+          python3 reports/pick/compare.py
           git diff --exit-code -- reports/pick
