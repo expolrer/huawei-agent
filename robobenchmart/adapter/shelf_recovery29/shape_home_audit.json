@@ -1,0 +1,1166 @@
+{
+ "origin": "simulation RGB-D upright only",
+ "units": "mm",
+ "sources": {
+  "29": "fallenStatic29.aWupOjKw",
+  "96": "footFall96.5ou8VVqm"
+ },
+ "before": {
+  "29": {
+   "CocaColaPETProxy": {
+    "input_sha": "f58b5fb9f554af030d5e07e60adab96c81428fad7222fdea2bc263b36d75a98a",
+    "method": "profile",
+    "xy_mm": [
+     -1016.0738,
+     -213.7486
+    ]
+   },
+   "SpritePETProxy": {
+    "input_sha": "72c638530b1cf80dddaff5dda268258db665abcf09436707ab097335244b2ae8",
+    "method": "profile",
+    "xy_mm": [
+     -816.3413,
+     -216.3084
+    ]
+   },
+   "PepsiPETProxy": {
+    "input_sha": "4c01834585c3cefbee63985768dc014993258672bfe74b082e1b3e24538b4d16",
+    "method": "profile",
+    "xy_mm": [
+     -617.7474,
+     -214.7114
+    ]
+   },
+   "SparklingLime": {
+    "input_sha": "45c9d59dfe3e68213c05381b61f85922ee4b4c87616a38bf2e25967fdec158b6",
+    "method": "profile",
+    "xy_mm": [
+     -422.5218,
+     -219.8162
+    ]
+   },
+   "SpringWater": {
+    "input_sha": "36266e2673c7cf236fdbff259a00181e25643eccc5d4cdfa60ad44315388d1f4",
+    "method": "profile",
+    "xy_mm": [
+     -230.2944,
+     -217.7202
+    ]
+   },
+   "MineralWater": {
+    "input_sha": "da1514b23a02cd92bb6865a6779a9acf3d6ec9bc563c20b7f5fca919895c323b",
+    "method": "profile",
+    "xy_mm": [
+     -39.6473,
+     -221.3455
+    ]
+   },
+   "TonicWaterCan": {
+    "input_sha": "7c40c06ec603a72e5d47af199841dfa215871cb8b111df314667840146beaab6",
+    "method": "barrel",
+    "xy_mm": [
+     149.5247,
+     -218.951
+    ]
+   },
+   "GingerAleCan": {
+    "input_sha": "09e74dd3c6d91f26a70514d628406580f07178a5a3339e770ed9d7d3df932297",
+    "method": "barrel",
+    "xy_mm": [
+     339.6595,
+     -219.9347
+    ]
+   },
+   "CherrySodaCan": {
+    "input_sha": "f19e12476907af3212a3228db56f90f9b4b2a03278e96622ef04dfee4bd9f63f",
+    "method": "barrel",
+    "xy_mm": [
+     529.3745,
+     -219.5114
+    ]
+   },
+   "GrapeSodaCan": {
+    "input_sha": "bc7265d5f934def7beda5fb9e213ecca8100c50ddc3f55aa5e99212c6b18077e",
+    "method": "barrel",
+    "xy_mm": [
+     719.5529,
+     -219.481
+    ]
+   },
+   "ColaZeroCan": {
+    "input_sha": "d3b7d7a62617d346f325cc4029e1819a5bf0a77bf350508d0a1092797b564723",
+    "method": "barrel",
+    "xy_mm": [
+     906.3541,
+     -222.9062
+    ]
+   },
+   "GrapefruitSodaCan": {
+    "input_sha": "98b7f2b7fa6b3c4ee8499510bfd8cfb332b26b8cd9b6c4c2dc3444c2310b26c5",
+    "method": "barrel",
+    "xy_mm": [
+     1090.4913,
+     -221.9151
+    ]
+   },
+   "MonsterEnergyDrink": {
+    "input_sha": "7f7602932ba6a9bc800eee30c681b65529dbbd8b3f213b56730b03c63251239d",
+    "method": "barrel",
+    "xy_mm": [
+     -1019.5208,
+     -241.5067
+    ]
+   },
+   "LitEnergyDrinkClassic": {
+    "input_sha": "4e47f20115a024cdf9bdf51d5c89562d2a9acfd7d8eb1af731a626072b8394cf",
+    "method": "profile",
+    "xy_mm": [
+     -824.8104,
+     -243.3829
+    ]
+   },
+   "FantaSaborNaranja2L": {
+    "input_sha": "ffed533bf621936483232e1340f92c0aacbdb218b7be6426756600a74c7aecde",
+    "method": "profile",
+    "xy_mm": [
+     -621.2625,
+     -232.6835
+    ]
+   },
+   "GreenTeaPET": {
+    "input_sha": "df852f2ca64d113d4d1ed12c27975ba1d73d65bcc06f8e17468ad32056b477d1",
+    "method": "profile",
+    "xy_mm": [
+     -417.7114,
+     -217.7314
+    ]
+   },
+   "OolongTeaPET": {
+    "input_sha": "f01128324456b82bd0517168cdc83807f81e8c41345c541c4d2aae09caa6e283",
+    "method": "profile",
+    "xy_mm": [
+     -222.9039,
+     -217.3131
+    ]
+   },
+   "LemonTeaPET": {
+    "input_sha": "cefebe7ea0322a982c2f35a836908aebbf72c47adfce4e57786cf72883dd6c8f",
+    "method": "profile",
+    "xy_mm": [
+     -30.9015,
+     -220.2158
+    ]
+   },
+   "BlackCoffeeCan": {
+    "input_sha": "1dbde37b899472098d59620a68e30bfd95d74887ee70ee9e29bfd273396379a4",
+    "method": "barrel",
+    "xy_mm": [
+     153.3842,
+     -224.927
+    ]
+   },
+   "MilkCoffeeCan": {
+    "input_sha": "a9a2efe80f5da8d4a7789b0aedb24d01e368f1965e2aa88f6db4b647100552e9",
+    "method": "barrel",
+    "xy_mm": [
+     334.6288,
+     -222.9307
+    ]
+   },
+   "BerryEnergyCan": {
+    "input_sha": "8079af81cfe457176cb6630c41f09a0f102d1aa7e31d46e48fac01fa2a944fe4",
+    "method": "barrel",
+    "xy_mm": [
+     518.2805,
+     -222.4673
+    ]
+   },
+   "CoconutWaterPET": {
+    "input_sha": "60efd4535804b0cfd6f73064359c47c9c0ead479cd4fbbc662959c69d1eb6146",
+    "method": "profile",
+    "xy_mm": [
+     706.0267,
+     -219.3718
+    ]
+   },
+   "OrangeJuicePET": {
+    "input_sha": "0701766633500c6e33f2801a33752c92b1f16811dc9954841f1c734146e5ba34",
+    "method": "profile",
+    "xy_mm": [
+     899.5288,
+     -216.8645
+    ]
+   },
+   "AppleJuicePET": {
+    "input_sha": "5dcdc4ed52955e42d45d024cafd5ec0cf52aba5eabc757b7c7887425a456610a",
+    "method": "profile",
+    "xy_mm": [
+     1093.9499,
+     -218.9325
+    ]
+   },
+   "GenericRedWineBottle": {
+    "input_sha": "b400711d9327ec7b0277a68e4a36d108565b912f99d249db3a03823d14e2f0a4",
+    "method": "profile",
+    "rejected": "insufficient agreement on the original slot"
+   },
+   "DuffBeerCan": {
+    "input_sha": "a385be563c18a045e8fb1bb2469c77eab5833e07d6d0305dc10c298538427cac",
+    "method": "barrel",
+    "xy_mm": [
+     -815.365,
+     -237.4681
+    ]
+   },
+   "AmberLagerBottle": {
+    "input_sha": "1f04c385a882ecfa7b9cd691fb35efb2f5d543c9dd406804274735f0d0533a00",
+    "method": "profile",
+    "xy_mm": [
+     -627.8005,
+     -221.9702
+    ]
+   },
+   "WheatBeerCan": {
+    "input_sha": "d503fd89548794417d3b2395bda9acf47c3f0c48c1acc067cd50e685b987b40b",
+    "method": "barrel",
+    "xy_mm": [
+     -438.6516,
+     -218.4723
+    ]
+   },
+   "DryAppleCiderCan": {
+    "input_sha": "a53c5b860645ae06e48bb9b6d94b58882d0ad8b61b0b940e417c428a87954f79",
+    "method": "barrel",
+    "xy_mm": [
+     -246.8758,
+     -218.9196
+    ]
+   },
+   "PearCiderBottle": {
+    "input_sha": "6a3323fa0db7456dc6f4813d0e60ec5c963d23d2f2c59c639ae2d37fd9d75994",
+    "method": "profile",
+    "xy_mm": [
+     -56.7116,
+     -220.3727
+    ]
+   },
+   "LemonRadlerCan": {
+    "input_sha": "d37d104db0f4af82d92e6a59ac3f6ff601585a5b1b5b7227a9368f85a0044632",
+    "method": "barrel",
+    "xy_mm": [
+     130.4903,
+     -221.905
+    ]
+   },
+   "PlumWineBottle": {
+    "input_sha": "58129811dfbf26f4b3a32331aa78e7dcc218cc8ec58d3a26e9b3d130c3db07ec",
+    "method": "profile",
+    "xy_mm": [
+     318.7134,
+     -219.3315
+    ]
+   },
+   "SakeBottle": {
+    "input_sha": "4cf4e9b686484409440d16574b3ddcf8566e2b272d2eec6c3917dec24455896e",
+    "method": "profile",
+    "xy_mm": [
+     506.8626,
+     -222.3163
+    ]
+   },
+   "KombuchaBottle": {
+    "input_sha": "2a334762652de15999c3d2c5ab7a5e40294b3bb657209aadf10e5620c5d6af28",
+    "method": "profile",
+    "xy_mm": [
+     694.4281,
+     -219.9694
+    ]
+   },
+   "SportsDrinkPET": {
+    "input_sha": "8c6a07739dda8670c7a5f750aee72488aa4a43877c8572890a8c83e32ed53134",
+    "method": "profile",
+    "xy_mm": [
+     890.1084,
+     -214.2948
+    ]
+   },
+   "YogurtDrinkBottle": {
+    "input_sha": "744d2d84e6fd7cf5eae8c87697e911b6f4569c88179914fcabc245847ba219f8",
+    "method": "profile",
+    "xy_mm": [
+     1081.488,
+     -224.25
+    ]
+   }
+  },
+  "96": {
+   "CocaColaPETProxy": {
+    "input_sha": "f6ccfbba3f76e41cddf01cc80d5879126785be1f1d89c0d19b8db11be22e8c6a",
+    "method": "profile",
+    "xy_mm": [
+     -1016.0644,
+     -213.7486
+    ]
+   },
+   "SpritePETProxy": {
+    "input_sha": "7818ec12dd91d9c7d7739fbd9045940952a46a213560539e91ed844fcb701d1d",
+    "method": "profile",
+    "xy_mm": [
+     -816.3426,
+     -216.3189
+    ]
+   },
+   "PepsiPETProxy": {
+    "input_sha": "0280f2a08e7b0efb5510efaaeefe435b63006ef22c92736a8f3fb021d862329c",
+    "method": "profile",
+    "xy_mm": [
+     -617.7398,
+     -214.7114
+    ]
+   },
+   "SparklingLime": {
+    "input_sha": "f153c05ed24bff03cbdb7873eeb389a669c39c07ccd56f84fb350e236d120ac5",
+    "method": "profile",
+    "xy_mm": [
+     -422.5205,
+     -219.7988
+    ]
+   },
+   "SpringWater": {
+    "input_sha": "69d89d84b59e31eb286543e2fae708240a6e95dcd91dcca419d28c3fa64879fd",
+    "method": "profile",
+    "xy_mm": [
+     -230.2948,
+     -217.7219
+    ]
+   },
+   "MineralWater": {
+    "input_sha": "2097661982fa9b67adfd5a78976bc68ebcc2330a8119840989cb9a70019f31fb",
+    "method": "profile",
+    "xy_mm": [
+     -39.6043,
+     -221.3455
+    ]
+   },
+   "TonicWaterCan": {
+    "input_sha": "60083ea5a581d4ce2d6c2bfa7df78742a405abad688dba3c3072180f2d2925a2",
+    "method": "barrel",
+    "xy_mm": [
+     149.5395,
+     -218.949
+    ]
+   },
+   "GingerAleCan": {
+    "input_sha": "9bf5f50f0beac76dd42da796ba941733c637c2f22bfa09f13f7c25df879ad3f3",
+    "method": "barrel",
+    "xy_mm": [
+     339.6623,
+     -219.8923
+    ]
+   },
+   "CherrySodaCan": {
+    "input_sha": "378f51a70119889a933a6bd843c0324d2380799cb3745c740b477e7fca0d9fd4",
+    "method": "barrel",
+    "xy_mm": [
+     529.3908,
+     -219.4986
+    ]
+   },
+   "GrapeSodaCan": {
+    "input_sha": "57a26879bdc27ad88ea5287bdafa9c42928137df586f0bc4cf26054cebe2c410",
+    "method": "barrel",
+    "xy_mm": [
+     719.5453,
+     -219.4963
+    ]
+   },
+   "ColaZeroCan": {
+    "input_sha": "f8251781d10aa43f5141448dbffb289bc645efb3b14f1d103ec51195e8503ba3",
+    "method": "barrel",
+    "xy_mm": [
+     906.366,
+     -222.8986
+    ]
+   },
+   "GrapefruitSodaCan": {
+    "input_sha": "7a5e3e4ee3dbe962b006aeaf503aaa076353dc22f5ab7970434caf409035f05e",
+    "method": "barrel",
+    "xy_mm": [
+     1090.4913,
+     -221.9151
+    ]
+   },
+   "MonsterEnergyDrink": {
+    "input_sha": "9c43ffd78c75d40f6fe690d4c51c0c3718f89cb188c25adc67e7fcbc79bfbb2b",
+    "method": "barrel",
+    "xy_mm": [
+     -1019.5084,
+     -241.5052
+    ]
+   },
+   "LitEnergyDrinkClassic": {
+    "input_sha": "2030874b3320c1caba68b42f5cd0daa3fae6d3fd22a1bb2961c2d56af48b22e8",
+    "method": "profile",
+    "xy_mm": [
+     -824.8104,
+     -243.3829
+    ]
+   },
+   "FantaSaborNaranja2L": {
+    "input_sha": "e7f328b8217d5116bbc8298d89a45bf38efe6a5172ec80f476ccd44996bb5e9c",
+    "method": "profile",
+    "xy_mm": [
+     -621.349,
+     -232.6375
+    ]
+   },
+   "GreenTeaPET": {
+    "input_sha": "a2740e814ff8d5a08091c444af2d57db4ffb5b250f0e2ce09bd3ea923972bc7a",
+    "method": "profile",
+    "xy_mm": [
+     -417.7114,
+     -217.7314
+    ]
+   },
+   "OolongTeaPET": {
+    "input_sha": "70935415172e9c0d0ddef7f073f0b25c0f71b3782843cd731c5b39b72d64bab3",
+    "method": "profile",
+    "xy_mm": [
+     -222.8662,
+     -217.3115
+    ]
+   },
+   "LemonTeaPET": {
+    "input_sha": "cccbd56c71da841105880c364895a16b3539f3337dc93e843a7f8c911910d243",
+    "method": "profile",
+    "xy_mm": [
+     -30.9465,
+     -220.2158
+    ]
+   },
+   "BlackCoffeeCan": {
+    "input_sha": "28029b32de07e99e972aeb5102e4ef01ccdf342d6c11760243c1b103ea850d62",
+    "method": "barrel",
+    "xy_mm": [
+     153.3842,
+     -224.927
+    ]
+   },
+   "MilkCoffeeCan": {
+    "input_sha": "ba3185b5d326da72c8db756644b974f5a7a445ff11ecff144fb2c860d18495ab",
+    "method": "barrel",
+    "xy_mm": [
+     334.6288,
+     -222.9307
+    ]
+   },
+   "BerryEnergyCan": {
+    "input_sha": "20db523cd3c483439330ace56665467f3e6668fc26a10c92482dd8f41e4e4575",
+    "method": "barrel",
+    "xy_mm": [
+     518.284,
+     -222.4656
+    ]
+   },
+   "CoconutWaterPET": {
+    "input_sha": "0cad9c3896b91d39a9a8a8acb1918d4465f6477b59a604cb3a9e694bc8901948",
+    "method": "profile",
+    "xy_mm": [
+     705.9848,
+     -219.3718
+    ]
+   },
+   "OrangeJuicePET": {
+    "input_sha": "7fe371e8f1aa5de5f60a47bd6090260b5811d5077304fa355ec9e6befe0752da",
+    "method": "profile",
+    "xy_mm": [
+     899.5288,
+     -216.8645
+    ]
+   },
+   "AppleJuicePET": {
+    "input_sha": "c4343493d7b0d8ae947e4f8cd609590fe76acc3a92251aa71f105b85a6e3b700",
+    "method": "profile",
+    "xy_mm": [
+     1093.9436,
+     -218.9325
+    ]
+   },
+   "GenericRedWineBottle": {
+    "input_sha": "cbcce7e845459001430ed0b7bbbf0d38890ef4536e62003d4dd3da53462afb2c",
+    "method": "profile",
+    "rejected": "insufficient agreement on the original slot"
+   },
+   "DuffBeerCan": {
+    "input_sha": "7c247172af8c4e2e058888c3aa535a67a25cebebf16232ddddbd1d2cf80bd381",
+    "method": "barrel",
+    "xy_mm": [
+     -815.3186,
+     -237.4264
+    ]
+   },
+   "AmberLagerBottle": {
+    "input_sha": "508eb37e68c288fae12024810fca7f2ed3caba67131b2c82a25712be9ada88cc",
+    "method": "profile",
+    "xy_mm": [
+     -627.8172,
+     -221.9489
+    ]
+   },
+   "WheatBeerCan": {
+    "input_sha": "e3d73721acd5f4c94f50850928d7a0a36a9044069572bb181fdd55f49fd7e6be",
+    "method": "barrel",
+    "xy_mm": [
+     -438.6395,
+     -218.4704
+    ]
+   },
+   "DryAppleCiderCan": {
+    "input_sha": "9a6bb028ca99bb9098db277ca93c7d1aa7c3d3045fb4de035af72abc7b0dbe5d",
+    "method": "barrel",
+    "xy_mm": [
+     -246.8758,
+     -218.9196
+    ]
+   },
+   "PearCiderBottle": {
+    "input_sha": "4402cff27c26d8b77ef799b53614954a9ed130b21db25c333e8b373f19809b6e",
+    "method": "profile",
+    "xy_mm": [
+     -56.7116,
+     -220.3727
+    ]
+   },
+   "LemonRadlerCan": {
+    "input_sha": "5db90602e5245c48d5167c167de94541000c3c37e27b33b9051b0946843f8dbd",
+    "method": "barrel",
+    "xy_mm": [
+     130.4903,
+     -221.905
+    ]
+   },
+   "PlumWineBottle": {
+    "input_sha": "3e174fd2f05f420f21d7ad91682413f50119c8668f9726bf295db9cbab1c6bdc",
+    "method": "profile",
+    "xy_mm": [
+     318.7151,
+     -219.3315
+    ]
+   },
+   "SakeBottle": {
+    "input_sha": "dc347f1c6743e327e2256721aa99000ad984b65a5ba460ccdc0e6fd3e742671c",
+    "method": "profile",
+    "xy_mm": [
+     506.8626,
+     -222.3163
+    ]
+   },
+   "KombuchaBottle": {
+    "input_sha": "5370d1aa4e07546346af7b581d6e84361d1ba4f3eae4ee4934ac7c60feb0d30a",
+    "method": "profile",
+    "xy_mm": [
+     694.4162,
+     -219.967
+    ]
+   },
+   "SportsDrinkPET": {
+    "input_sha": "0041abbccd70fa64fc840f4842e1d4b6270468e482475035b433f56edd5d64af",
+    "method": "profile",
+    "xy_mm": [
+     890.1099,
+     -214.2948
+    ]
+   },
+   "YogurtDrinkBottle": {
+    "input_sha": "d194313ff4bd1094a5894ef56cc6a19fe88b454c3fbc9d856484f2214297c16f",
+    "method": "profile",
+    "xy_mm": [
+     1081.488,
+     -224.25
+    ]
+   }
+  }
+ },
+ "after": {
+  "29": {
+   "CocaColaPETProxy": {
+    "input_sha": "f58b5fb9f554af030d5e07e60adab96c81428fad7222fdea2bc263b36d75a98a",
+    "method": "profile",
+    "xy_mm": [
+     -1016.0884,
+     -213.358
+    ]
+   },
+   "SpritePETProxy": {
+    "input_sha": "72c638530b1cf80dddaff5dda268258db665abcf09436707ab097335244b2ae8",
+    "method": "profile",
+    "xy_mm": [
+     -816.4612,
+     -215.9167
+    ]
+   },
+   "PepsiPETProxy": {
+    "input_sha": "4c01834585c3cefbee63985768dc014993258672bfe74b082e1b3e24538b4d16",
+    "method": "profile",
+    "xy_mm": [
+     -617.7298,
+     -214.3368
+    ]
+   },
+   "SparklingLime": {
+    "input_sha": "45c9d59dfe3e68213c05381b61f85922ee4b4c87616a38bf2e25967fdec158b6",
+    "method": "profile",
+    "xy_mm": [
+     -422.5592,
+     -219.4425
+    ]
+   },
+   "SpringWater": {
+    "input_sha": "36266e2673c7cf236fdbff259a00181e25643eccc5d4cdfa60ad44315388d1f4",
+    "method": "profile",
+    "xy_mm": [
+     -230.2923,
+     -217.3816
+    ]
+   },
+   "MineralWater": {
+    "input_sha": "da1514b23a02cd92bb6865a6779a9acf3d6ec9bc563c20b7f5fca919895c323b",
+    "method": "profile",
+    "xy_mm": [
+     -39.6312,
+     -220.9494
+    ]
+   },
+   "TonicWaterCan": {
+    "input_sha": "7c40c06ec603a72e5d47af199841dfa215871cb8b111df314667840146beaab6",
+    "method": "barrel",
+    "xy_mm": [
+     149.5247,
+     -218.951
+    ]
+   },
+   "GingerAleCan": {
+    "input_sha": "09e74dd3c6d91f26a70514d628406580f07178a5a3339e770ed9d7d3df932297",
+    "method": "barrel",
+    "xy_mm": [
+     339.6595,
+     -219.9347
+    ]
+   },
+   "CherrySodaCan": {
+    "input_sha": "f19e12476907af3212a3228db56f90f9b4b2a03278e96622ef04dfee4bd9f63f",
+    "method": "barrel",
+    "xy_mm": [
+     529.3745,
+     -219.5114
+    ]
+   },
+   "GrapeSodaCan": {
+    "input_sha": "bc7265d5f934def7beda5fb9e213ecca8100c50ddc3f55aa5e99212c6b18077e",
+    "method": "barrel",
+    "xy_mm": [
+     719.5529,
+     -219.481
+    ]
+   },
+   "ColaZeroCan": {
+    "input_sha": "d3b7d7a62617d346f325cc4029e1819a5bf0a77bf350508d0a1092797b564723",
+    "method": "barrel",
+    "xy_mm": [
+     906.3541,
+     -222.9062
+    ]
+   },
+   "GrapefruitSodaCan": {
+    "input_sha": "98b7f2b7fa6b3c4ee8499510bfd8cfb332b26b8cd9b6c4c2dc3444c2310b26c5",
+    "method": "barrel",
+    "xy_mm": [
+     1090.4913,
+     -221.9151
+    ]
+   },
+   "MonsterEnergyDrink": {
+    "input_sha": "7f7602932ba6a9bc800eee30c681b65529dbbd8b3f213b56730b03c63251239d",
+    "method": "barrel",
+    "xy_mm": [
+     -1019.5208,
+     -241.5067
+    ]
+   },
+   "LitEnergyDrinkClassic": {
+    "input_sha": "4e47f20115a024cdf9bdf51d5c89562d2a9acfd7d8eb1af731a626072b8394cf",
+    "method": "profile",
+    "xy_mm": [
+     -824.9014,
+     -242.9927
+    ]
+   },
+   "FantaSaborNaranja2L": {
+    "input_sha": "ffed533bf621936483232e1340f92c0aacbdb218b7be6426756600a74c7aecde",
+    "method": "profile",
+    "xy_mm": [
+     -621.3865,
+     -232.3453
+    ]
+   },
+   "GreenTeaPET": {
+    "input_sha": "df852f2ca64d113d4d1ed12c27975ba1d73d65bcc06f8e17468ad32056b477d1",
+    "method": "profile",
+    "xy_mm": [
+     -417.578,
+     -217.4047
+    ]
+   },
+   "OolongTeaPET": {
+    "input_sha": "f01128324456b82bd0517168cdc83807f81e8c41345c541c4d2aae09caa6e283",
+    "method": "profile",
+    "xy_mm": [
+     -223.0528,
+     -216.9222
+    ]
+   },
+   "LemonTeaPET": {
+    "input_sha": "cefebe7ea0322a982c2f35a836908aebbf72c47adfce4e57786cf72883dd6c8f",
+    "method": "profile",
+    "xy_mm": [
+     -30.8567,
+     -219.8281
+    ]
+   },
+   "BlackCoffeeCan": {
+    "input_sha": "1dbde37b899472098d59620a68e30bfd95d74887ee70ee9e29bfd273396379a4",
+    "method": "barrel",
+    "xy_mm": [
+     153.3842,
+     -224.927
+    ]
+   },
+   "MilkCoffeeCan": {
+    "input_sha": "a9a2efe80f5da8d4a7789b0aedb24d01e368f1965e2aa88f6db4b647100552e9",
+    "method": "barrel",
+    "xy_mm": [
+     334.6288,
+     -222.9307
+    ]
+   },
+   "BerryEnergyCan": {
+    "input_sha": "8079af81cfe457176cb6630c41f09a0f102d1aa7e31d46e48fac01fa2a944fe4",
+    "method": "barrel",
+    "xy_mm": [
+     518.2805,
+     -222.4673
+    ]
+   },
+   "CoconutWaterPET": {
+    "input_sha": "60efd4535804b0cfd6f73064359c47c9c0ead479cd4fbbc662959c69d1eb6146",
+    "method": "profile",
+    "xy_mm": [
+     705.9836,
+     -219.0243
+    ]
+   },
+   "OrangeJuicePET": {
+    "input_sha": "0701766633500c6e33f2801a33752c92b1f16811dc9954841f1c734146e5ba34",
+    "method": "profile",
+    "xy_mm": [
+     899.659,
+     -216.5075
+    ]
+   },
+   "AppleJuicePET": {
+    "input_sha": "5dcdc4ed52955e42d45d024cafd5ec0cf52aba5eabc757b7c7887425a456610a",
+    "method": "profile",
+    "xy_mm": [
+     1093.8789,
+     -218.5443
+    ]
+   },
+   "GenericRedWineBottle": {
+    "input_sha": "b400711d9327ec7b0277a68e4a36d108565b912f99d249db3a03823d14e2f0a4",
+    "method": "profile",
+    "xy_mm": [
+     -1007.0237,
+     -234.4004
+    ]
+   },
+   "DuffBeerCan": {
+    "input_sha": "a385be563c18a045e8fb1bb2469c77eab5833e07d6d0305dc10c298538427cac",
+    "method": "barrel",
+    "xy_mm": [
+     -815.365,
+     -237.4681
+    ]
+   },
+   "AmberLagerBottle": {
+    "input_sha": "1f04c385a882ecfa7b9cd691fb35efb2f5d543c9dd406804274735f0d0533a00",
+    "method": "profile",
+    "xy_mm": [
+     -627.8435,
+     -221.575
+    ]
+   },
+   "WheatBeerCan": {
+    "input_sha": "d503fd89548794417d3b2395bda9acf47c3f0c48c1acc067cd50e685b987b40b",
+    "method": "barrel",
+    "xy_mm": [
+     -438.6516,
+     -218.4723
+    ]
+   },
+   "DryAppleCiderCan": {
+    "input_sha": "a53c5b860645ae06e48bb9b6d94b58882d0ad8b61b0b940e417c428a87954f79",
+    "method": "barrel",
+    "xy_mm": [
+     -246.8758,
+     -218.9196
+    ]
+   },
+   "PearCiderBottle": {
+    "input_sha": "6a3323fa0db7456dc6f4813d0e60ec5c963d23d2f2c59c639ae2d37fd9d75994",
+    "method": "profile",
+    "xy_mm": [
+     -56.706,
+     -219.9032
+    ]
+   },
+   "LemonRadlerCan": {
+    "input_sha": "d37d104db0f4af82d92e6a59ac3f6ff601585a5b1b5b7227a9368f85a0044632",
+    "method": "barrel",
+    "xy_mm": [
+     130.4903,
+     -221.905
+    ]
+   },
+   "PlumWineBottle": {
+    "input_sha": "58129811dfbf26f4b3a32331aa78e7dcc218cc8ec58d3a26e9b3d130c3db07ec",
+    "method": "profile",
+    "xy_mm": [
+     318.7162,
+     -218.9412
+    ]
+   },
+   "SakeBottle": {
+    "input_sha": "4cf4e9b686484409440d16574b3ddcf8566e2b272d2eec6c3917dec24455896e",
+    "method": "profile",
+    "xy_mm": [
+     506.8617,
+     -221.8574
+    ]
+   },
+   "KombuchaBottle": {
+    "input_sha": "2a334762652de15999c3d2c5ab7a5e40294b3bb657209aadf10e5620c5d6af28",
+    "method": "profile",
+    "xy_mm": [
+     694.4358,
+     -219.6527
+    ]
+   },
+   "SportsDrinkPET": {
+    "input_sha": "8c6a07739dda8670c7a5f750aee72488aa4a43877c8572890a8c83e32ed53134",
+    "method": "profile",
+    "xy_mm": [
+     890.175,
+     -213.9025
+    ]
+   },
+   "YogurtDrinkBottle": {
+    "input_sha": "744d2d84e6fd7cf5eae8c87697e911b6f4569c88179914fcabc245847ba219f8",
+    "method": "profile",
+    "xy_mm": [
+     1081.4792,
+     -223.9885
+    ]
+   }
+  },
+  "96": {
+   "CocaColaPETProxy": {
+    "input_sha": "f6ccfbba3f76e41cddf01cc80d5879126785be1f1d89c0d19b8db11be22e8c6a",
+    "method": "profile",
+    "xy_mm": [
+     -1016.0884,
+     -213.358
+    ]
+   },
+   "SpritePETProxy": {
+    "input_sha": "7818ec12dd91d9c7d7739fbd9045940952a46a213560539e91ed844fcb701d1d",
+    "method": "profile",
+    "xy_mm": [
+     -816.4462,
+     -215.9269
+    ]
+   },
+   "PepsiPETProxy": {
+    "input_sha": "0280f2a08e7b0efb5510efaaeefe435b63006ef22c92736a8f3fb021d862329c",
+    "method": "profile",
+    "xy_mm": [
+     -617.7318,
+     -214.3373
+    ]
+   },
+   "SparklingLime": {
+    "input_sha": "f153c05ed24bff03cbdb7873eeb389a669c39c07ccd56f84fb350e236d120ac5",
+    "method": "profile",
+    "xy_mm": [
+     -422.5506,
+     -219.4425
+    ]
+   },
+   "SpringWater": {
+    "input_sha": "69d89d84b59e31eb286543e2fae708240a6e95dcd91dcca419d28c3fa64879fd",
+    "method": "profile",
+    "xy_mm": [
+     -230.2926,
+     -217.3816
+    ]
+   },
+   "MineralWater": {
+    "input_sha": "2097661982fa9b67adfd5a78976bc68ebcc2330a8119840989cb9a70019f31fb",
+    "method": "profile",
+    "xy_mm": [
+     -39.5983,
+     -220.9536
+    ]
+   },
+   "TonicWaterCan": {
+    "input_sha": "60083ea5a581d4ce2d6c2bfa7df78742a405abad688dba3c3072180f2d2925a2",
+    "method": "barrel",
+    "xy_mm": [
+     149.5395,
+     -218.949
+    ]
+   },
+   "GingerAleCan": {
+    "input_sha": "9bf5f50f0beac76dd42da796ba941733c637c2f22bfa09f13f7c25df879ad3f3",
+    "method": "barrel",
+    "xy_mm": [
+     339.6623,
+     -219.8923
+    ]
+   },
+   "CherrySodaCan": {
+    "input_sha": "378f51a70119889a933a6bd843c0324d2380799cb3745c740b477e7fca0d9fd4",
+    "method": "barrel",
+    "xy_mm": [
+     529.3908,
+     -219.4986
+    ]
+   },
+   "GrapeSodaCan": {
+    "input_sha": "57a26879bdc27ad88ea5287bdafa9c42928137df586f0bc4cf26054cebe2c410",
+    "method": "barrel",
+    "xy_mm": [
+     719.5453,
+     -219.4963
+    ]
+   },
+   "ColaZeroCan": {
+    "input_sha": "f8251781d10aa43f5141448dbffb289bc645efb3b14f1d103ec51195e8503ba3",
+    "method": "barrel",
+    "xy_mm": [
+     906.366,
+     -222.8986
+    ]
+   },
+   "GrapefruitSodaCan": {
+    "input_sha": "7a5e3e4ee3dbe962b006aeaf503aaa076353dc22f5ab7970434caf409035f05e",
+    "method": "barrel",
+    "xy_mm": [
+     1090.4913,
+     -221.9151
+    ]
+   },
+   "MonsterEnergyDrink": {
+    "input_sha": "9c43ffd78c75d40f6fe690d4c51c0c3718f89cb188c25adc67e7fcbc79bfbb2b",
+    "method": "barrel",
+    "xy_mm": [
+     -1019.5084,
+     -241.5052
+    ]
+   },
+   "LitEnergyDrinkClassic": {
+    "input_sha": "2030874b3320c1caba68b42f5cd0daa3fae6d3fd22a1bb2961c2d56af48b22e8",
+    "method": "profile",
+    "xy_mm": [
+     -824.9014,
+     -242.9927
+    ]
+   },
+   "FantaSaborNaranja2L": {
+    "input_sha": "e7f328b8217d5116bbc8298d89a45bf38efe6a5172ec80f476ccd44996bb5e9c",
+    "method": "profile",
+    "xy_mm": [
+     -621.4261,
+     -232.2439
+    ]
+   },
+   "GreenTeaPET": {
+    "input_sha": "a2740e814ff8d5a08091c444af2d57db4ffb5b250f0e2ce09bd3ea923972bc7a",
+    "method": "profile",
+    "xy_mm": [
+     -417.5783,
+     -217.4192
+    ]
+   },
+   "OolongTeaPET": {
+    "input_sha": "70935415172e9c0d0ddef7f073f0b25c0f71b3782843cd731c5b39b72d64bab3",
+    "method": "profile",
+    "xy_mm": [
+     -223.0696,
+     -216.9857
+    ]
+   },
+   "LemonTeaPET": {
+    "input_sha": "cccbd56c71da841105880c364895a16b3539f3337dc93e843a7f8c911910d243",
+    "method": "profile",
+    "xy_mm": [
+     -30.8599,
+     -219.8297
+    ]
+   },
+   "BlackCoffeeCan": {
+    "input_sha": "28029b32de07e99e972aeb5102e4ef01ccdf342d6c11760243c1b103ea850d62",
+    "method": "barrel",
+    "xy_mm": [
+     153.3842,
+     -224.927
+    ]
+   },
+   "MilkCoffeeCan": {
+    "input_sha": "ba3185b5d326da72c8db756644b974f5a7a445ff11ecff144fb2c860d18495ab",
+    "method": "barrel",
+    "xy_mm": [
+     334.6288,
+     -222.9307
+    ]
+   },
+   "BerryEnergyCan": {
+    "input_sha": "20db523cd3c483439330ace56665467f3e6668fc26a10c92482dd8f41e4e4575",
+    "method": "barrel",
+    "xy_mm": [
+     518.284,
+     -222.4656
+    ]
+   },
+   "CoconutWaterPET": {
+    "input_sha": "0cad9c3896b91d39a9a8a8acb1918d4465f6477b59a604cb3a9e694bc8901948",
+    "method": "profile",
+    "xy_mm": [
+     705.9865,
+     -219.0341
+    ]
+   },
+   "OrangeJuicePET": {
+    "input_sha": "7fe371e8f1aa5de5f60a47bd6090260b5811d5077304fa355ec9e6befe0752da",
+    "method": "profile",
+    "xy_mm": [
+     899.659,
+     -216.5075
+    ]
+   },
+   "AppleJuicePET": {
+    "input_sha": "c4343493d7b0d8ae947e4f8cd609590fe76acc3a92251aa71f105b85a6e3b700",
+    "method": "profile",
+    "xy_mm": [
+     1093.8789,
+     -218.5443
+    ]
+   },
+   "GenericRedWineBottle": {
+    "input_sha": "cbcce7e845459001430ed0b7bbbf0d38890ef4536e62003d4dd3da53462afb2c",
+    "method": "profile",
+    "xy_mm": [
+     -1007.0037,
+     -234.4165
+    ]
+   },
+   "DuffBeerCan": {
+    "input_sha": "7c247172af8c4e2e058888c3aa535a67a25cebebf16232ddddbd1d2cf80bd381",
+    "method": "barrel",
+    "xy_mm": [
+     -815.3186,
+     -237.4264
+    ]
+   },
+   "AmberLagerBottle": {
+    "input_sha": "508eb37e68c288fae12024810fca7f2ed3caba67131b2c82a25712be9ada88cc",
+    "method": "profile",
+    "xy_mm": [
+     -627.8423,
+     -221.5192
+    ]
+   },
+   "WheatBeerCan": {
+    "input_sha": "e3d73721acd5f4c94f50850928d7a0a36a9044069572bb181fdd55f49fd7e6be",
+    "method": "barrel",
+    "xy_mm": [
+     -438.6395,
+     -218.4704
+    ]
+   },
+   "DryAppleCiderCan": {
+    "input_sha": "9a6bb028ca99bb9098db277ca93c7d1aa7c3d3045fb4de035af72abc7b0dbe5d",
+    "method": "barrel",
+    "xy_mm": [
+     -246.8758,
+     -218.9196
+    ]
+   },
+   "PearCiderBottle": {
+    "input_sha": "4402cff27c26d8b77ef799b53614954a9ed130b21db25c333e8b373f19809b6e",
+    "method": "profile",
+    "xy_mm": [
+     -56.706,
+     -219.9032
+    ]
+   },
+   "LemonRadlerCan": {
+    "input_sha": "5db90602e5245c48d5167c167de94541000c3c37e27b33b9051b0946843f8dbd",
+    "method": "barrel",
+    "xy_mm": [
+     130.4903,
+     -221.905
+    ]
+   },
+   "PlumWineBottle": {
+    "input_sha": "3e174fd2f05f420f21d7ad91682413f50119c8668f9726bf295db9cbab1c6bdc",
+    "method": "profile",
+    "xy_mm": [
+     318.7162,
+     -218.9412
+    ]
+   },
+   "SakeBottle": {
+    "input_sha": "dc347f1c6743e327e2256721aa99000ad984b65a5ba460ccdc0e6fd3e742671c",
+    "method": "profile",
+    "xy_mm": [
+     506.8617,
+     -221.8574
+    ]
+   },
+   "KombuchaBottle": {
+    "input_sha": "5370d1aa4e07546346af7b581d6e84361d1ba4f3eae4ee4934ac7c60feb0d30a",
+    "method": "profile",
+    "xy_mm": [
+     694.459,
+     -219.6527
+    ]
+   },
+   "SportsDrinkPET": {
+    "input_sha": "0041abbccd70fa64fc840f4842e1d4b6270468e482475035b433f56edd5d64af",
+    "method": "profile",
+    "xy_mm": [
+     890.1624,
+     -213.9025
+    ]
+   },
+   "YogurtDrinkBottle": {
+    "input_sha": "d194313ff4bd1094a5894ef56cc6a19fe88b454c3fbc9d856484f2214297c16f",
+    "method": "profile",
+    "xy_mm": [
+     1081.4792,
+     -223.9885
+    ]
+   }
+  }
+ }
+}

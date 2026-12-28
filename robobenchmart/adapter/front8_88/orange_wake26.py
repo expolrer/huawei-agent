@@ -1,0 +1,90 @@
+"""Diagnostic only: wake target without any approach or force."""
+from pathlib import Path
+import hashlib, os, subprocess as sp, sys
+
+root=Path.cwd()
+src=root/'orange02.g6eUs9cN'
+dst=Path(__file__).resolve().parent
+assert __debug__ and dst.parent==root and dst.name.startswith('depthO26.')
+assert not any(k.startswith('DEV_') for k in os.environ)
+assert hashlib.sha256((src/'orange.sha256').read_bytes()).hexdigest()=='496eb23b4b54e534843366f9cfc4364bb2c02e1d13b016acf29348abf0f7e39d'
+sp.run(['sha256sum','--quiet','-c','orange.sha256'],cwd=src,check=True)
+assert hashlib.sha256((root/'front400_v2/dev_controls/fixed_route02/results.json').read_bytes()).hexdigest()=='3d7ab616be40fdec1a587188fdbb997d0bdd575c432863444a5695ed699a76d4'
+manifest=[]
+for line in (src/'orange.sha256').read_text().splitlines():
+    _,name=line.split()
+    assert Path(name).name==name
+    data=(src/name).read_bytes()
+    if name=='next_plan.py':
+        data=(root/'singleO.nl2a215w/next_plan.py').read_bytes()
+        assert hashlib.sha256(data).hexdigest()=='a4453a77e2b1bf914cf62fcc66599be668f53ac84b002d1f997524d126cd4a08'
+    if name in ('dev_pair_worker.py','orange_control.py','repair_fresh.py'):
+        s=data.decode().replace('orange_contact01','orange_wake26')
+        if name=='dev_pair_worker.py':
+            s=s.replace("batch=batch.parent/'orange_wake26'","batch=root/'orange_wake26'")
+            anchor='        # Match demo88.play at frame 86, after the guarded preparation.'
+            assert s.count(anchor)==1
+            s=s.replace(anchor,"""        stop=c.arm_state(b,cap.joint_names).copy()
+        jaw=float(np.clip((stop[7]-.02)/.03,-1.,1.))
+        guard(np.tile(stop[:7],(48,1)))
+        body,=target._bodies
+        (work/'wake.json').write_text(json.dumps(dict(diagnostic_only=True,sleep=bool(body.is_sleeping),hold=stop.tolist())))
+        body.wake_up()
+        for _ in range(48):
+            cap.tick(stop[:7],jaw)
+        raise pilot.Rejected('diagnostic only: wake under static hold')""")
+            assert s.count('            substeps.append(tick)')==1
+            s=s.replace('            substeps.append(tick)',"""            tick['gap']=[]
+            substeps.append(tick)""")
+            s=s.replace("                    tick['pairs'].append", """                    tick['gap'].append(dict(sleep=[bool(getattr(body,'is_sleeping',False)) for body in co.bodies],
+                        points=[[float(pt.separation),float(np.linalg.norm(pt.impulse))] for pt in co.points]))
+                    tick['pairs'].append""")
+            assert "tick['gap'].append" in s
+            assert s.count('            if jaw_dev and before_close:')==1
+            s=s.replace('            if jaw_dev and before_close:',"""            if orange and before_close:
+                if cmd[7]<0:
+                    before_close=False
+                elif cmd[7]>0 and not held and not attached:
+                    cmd=cmd.copy()
+                    cmd[7]=config['orange_open']
+                    try:
+                        cmd[:7]=center_command(fk,np.asarray(cmd[:7],float),torso,center[0],step)
+                    except ValueError as exc:
+                        raise pilot.Rejected(str(exc)) from exc
+            if jaw_dev and before_close:""")
+            assert s.count('if milk_dev:\n            assert job')==1
+            s=s.replace('if milk_dev:\n            assert job','if orange:\n            depth_dev=True\n        if milk_dev:\n            assert job')
+        elif name=='repair_fresh.py':
+            assert s.count('str(gpu)')==2
+            s=s.replace('str(gpu)',"'1'")
+        else:
+            s=s.replace("target=base.parent/'orange_wake26'","target=root/'orange_wake26'")
+            s=s.replace('driver.p=dict(p,run_ids=ids','driver.p=dict(p,orange_open=0.793408989906311,run_ids=ids')
+            s=s.replace('np.testing.assert_array_equal(x[k],y[k])\n        n=', 'np.testing.assert_array_equal(x[k][:86],y[k][:86])\n        n=')
+            a=s.index("        for k in ('before','after'):")
+            b=s.index('    ticks=',a)
+            s=s[:a]+"""        np.testing.assert_array_equal(x['before'],y['before'])
+        np.testing.assert_array_equal(x['after'][:86],y['after'][:86])
+        assert len(y['after'])>=86
+"""+s[b:]
+            s=s.replace('    return n\n','    return 86\n')
+            a=s.index('        with cf.ThreadPoolExecutor')
+            b=s.index('        assert all([r',a)
+            s=s[:a]+"        result={c:driver.lane(i) for i,c in enumerate(p['conditions'],1)}\n"+s[b:]
+        compile(s,name,'exec')
+        data=s.encode()
+    file=dst/name
+    if sys.argv[1]=='--check':
+        with file.open('xb') as f:f.write(data)
+    assert file.read_bytes()==data
+    manifest.append(hashlib.sha256(data).hexdigest()+'  '+name+'\n')
+m=dst/'orange.sha256'
+if sys.argv[1]=='--check':
+    with m.open('x') as f:f.writelines(manifest)
+assert m.read_text()==''.join(manifest)
+os.environ.update(DEV_MATCHED_BASE='1',DEV_FIXED_STATION='1',DEV_ORANGE_CONTACT='1',
+    CUDA_DEVICE_ORDER='PCI_BUS_ID',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',
+    PYTHONPATH='reference96/runs_96/visibleBandsCherrySodaCan96.NFP68eZl:reference96/recovery_full_shelf.Je35cnRJ',
+    XDG_CACHE_HOME=str(root/'cache'),MS_ASSET_DIR=str(root/'reference96/sim_runtime_v01/ms_assets'),
+    VK_ICD_FILENAMES='/usr/share/vulkan/icd.d/nvidia_icd.json')
+os.execv(sys.executable,[sys.executable,'-B',str(dst/'orange_control.py'),sys.argv[1],hashlib.sha256(m.read_bytes()).hexdigest()])

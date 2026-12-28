@@ -1,0 +1,2 @@
+# 88 统一抬升退架
+当前 liftD，代码 code.gFIAMjOb/lift_queue.py lift36.py lift_path.py，00 由同源码code.UrQP2JkI先导通过；pid133926仅供参考。沿用BOTTOM36.md的物理与采集约束，底部中心、相同站位扰动、0:209指令保持与原 episode-000-agl3qvy9/ep_000.npz 逐帧一致，含整个闭爪。209:221 先竖直抬升20mm，221:259 回撤约140mm并过渡到原交接高度，259:266原指令不变。可口可乐TCP高118.25mm。未降低抓取高度；降低需要改接近或站位，不能混入本版。179步指令的sha为9083357a5140bcd23d335b06dcd7994d9eb9d341e035856d5accce80da289aa3。所有已执行动作与liftD/00/movie.npz前缀一致；放篮不属于本次。原bottomC 16通过/35持稳/36测试。核对退架时有无持稳丢失和初始接触。输出liftD/grid.mp4、grid.json，下到F盘子目录liftD，勿覆盖旧grid。自动生成的grid早停保留末帧。真实通过按pass、measured、movie、日志和物理事件核查。禁止新开400条或训练，等确认。

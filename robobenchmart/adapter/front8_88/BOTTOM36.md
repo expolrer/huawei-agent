@@ -1,0 +1,2 @@
+# 最新：首件瓶底原点，整段同指令
+替代 REVIEW36.md，禁止恢复旧队列。88 /work/operator/workspace/dexgraspvla_front8_v01 下 code.SMxC9FnX，bottomC/00 是同代码先验通过的可口可乐，bottomC.log 和 bottomC/launch.json 对应其余35项。GPU1/2串行各自队列，锁 collect.lock，底盘升降柱按落稳后底部3mm范围碰撞点XY包围盒中心、最低Z对齐，轴为货架方向，所有工位同一站位扰动。七轴和夹爪动作完整来源 episode-000-agl3qvy9/ep_000.npz，0:86准备，86:265学习动作，265交接保持；sha为179步float32字节。固定指令，非实测轨迹必然一样。起始8个link中心对00在1mm以内，起止各轴0.5度，初始腕部mask横向中心10%以内，退出17mm，守护。分析实测时逐帧比较state七轴与00的相同帧，夹爪宽度按物理接触单列。提前拦下只能报告已执行到哪，不拼接。只在真实36条检查结束后交付bottomC/grid.mp4，默认grid36.py将短于86帧的失败显示末帧，标注未通过；并列出原因。用户明确确认前禁止400条采集及训练。旧bottomA/B是校准与调试失败记录，非本组。

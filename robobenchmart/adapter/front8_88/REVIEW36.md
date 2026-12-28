@@ -1,0 +1,5 @@
+# 88 首排36项验证，优先于 HANDOFF_ZH.md
+最新：review36b GPU2 在03首帧接触未保存movie，导致该分支退出；01雪碧动力学拒绝已留帧。00、02已通过。原GPU1继续，禁止中断。接续进程94267 code.f1isMsig/resume36.py 等同一collect.lock，核实已排队，review36c.log及review36c/launch.json。待b退出才自动接续，已有movie逐条只读软链接复用，缺首帧拒绝仅重现相同拒绝并留帧，绝不转为通过。其余未做商品各一次。最终正式视频为review36c/grid.mp4自动合成，禁止重启。旧等候91491会自动超时。合成前检查所有拒绝、文件和日志。不要重复报告01、03。
+正式合成等待进程91491（核实命令及cwd，日志review36b/render2.log，第一次render.log为已解决引号错误），会等finished自动合成。不要重复启动。合成前勿把测试样片当正式结果。检查失败若无movie需单独排查，禁止拿别的物品代替。待用户确认才可开始8x50。
+用户确认真实36宫格前禁止正式采集或训练。根目录 /work/operator/workspace/dexgraspvla_front8_v01。review36b.log、review36b/launch.json，代码 code.3mOkxZ19/queue36.py verify36.py，collect.lock。物理卡1/2，CUDA_DEVICE_ORDER=PCI_BUS_ID，不能用 CUDA_VISIBLE_DEVICES=1 + cuda:0 代替显式SAPIEN卡号。check36a 是单项代码预检而非正式结果，check36a/test.mp4为重复素材编码测试，严禁交付。正式回放为 review36b/grid.mp4。
+固定种子881000同误差，统一实测参考 episode-000-agl3qvy9/ep_000.npz state[86,265]七轴；允许每轴0.5度误差、腕部mask横向中心偏差不超过画面10%，夹爪自适应；共享末点下发保夹，非放篮。保留拒绝。按00..35目录的pass.json与movie.npz核对。仅存在movie不能判定通过。仅在36个真实movie齐全且未合成且无合成进程时，根目录运行 reference96/sim_runtime_v01/venv/bin/python -B code.ztSkA38m/grid36.py review36b 。校验哈希、完整解码、本地F盘查看关键帧并交付。不要把旧参考可口可乐当作本轮数据。
