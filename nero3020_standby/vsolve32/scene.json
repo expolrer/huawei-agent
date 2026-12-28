@@ -1,0 +1,14 @@
+{
+ "version": "6b12e864d1b76528bfc19370d42c578031865af4e1f50ea9af1906ef8682dfc9",
+ "dependencies": 146,
+ "items": 108,
+ "sku": 36,
+ "station_count": 36,
+ "max_error_mm": 0.4149306332692504,
+ "code": {
+  "recovery.py": "3932f075aaba326f78e106e8141dc9f0674ee217a3748e30d2dedae1fecbe441",
+  "radial_pose.py": "fec97622075d63252c23bfd48dbb7d59a510c1291e576674b6bb7f49b51f1ec5",
+  "bidirectional_righting.py": "a9048e713bf9244a9a38f9bcf0986e4f27134fcf606d8ba25346233ff3ca7040",
+  "skill_path96.py": "c9dec4102698534d14a04fe418153e09a3c44e618b1448ebf8cb916312e4bd87"
+ }
+}
