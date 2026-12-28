@@ -109,6 +109,11 @@ def main():
     require(sorted(r["id"] for r in full.values()) == list(range(108)), "ablation coverage")
     if args.complete:
         require(base.keys() == plan.keys() and not data["waiting"], "incomplete evaluation")
+        if __package__:
+            from .verify_progress import verify_progress
+        else:
+            from verify_progress import verify_progress
+        verify_progress()
     print(f"Verified {len(base)}/{len(plan)} pairs and {len(full)} ablation pairs.")
 
 

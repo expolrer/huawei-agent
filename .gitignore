@@ -83,3 +83,12 @@ gpu*.lock
 **/wide10/zero[0-9].json
 **/wide10/stats.json
 **/wide10/control_share.json
+
+# Local checks and generated simulator runs
+.cache/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+/nero3020/ax*_*/
+/upright_monitor_1227/turn88_ppo*_u*_k*_p*/
+/panel1227_turn88_ppo*/

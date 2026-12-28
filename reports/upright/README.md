@@ -51,3 +51,20 @@
 python reports/upright/verify.py --whole-shelf
 python reports/upright/verify.py --require-pass
 ```
+
+## 外力推倒测试
+
+2026 年 12 月 28 日，针对 Coles 牛奶（SKU 10）在两个货位上施加外力，让商品在物理仿真中自然倒下，再由视觉控制器尝试扶正。13 个版本重复使用同一组 10 个场景。每个版本的 `push1` 和 `push3` 都在扰动阶段掉出货架，计入失败。整架固定倒伏测试的统计保持独立。
+
+| 版本 | 通过 | 失败原因及次数 |
+| --- | ---: | --- |
+| [axsoft_2241](../../nero3020/axsoft_2241.py) | 4/10 | 接触力超限 3，掉出货架 2，其他接触 1 |
+| [axsplit_2320](../../nero3020/axsplit_2320.py) | 1/10 | 起提夹持不足 3，掉出货架 2，后方扫碰、合爪不足、接触力超限、目标碰到邻物各 1 |
+| [axbelt_2320](../../nero3020/axbelt_2320.py) | 1/10 | 合爪不足 3，起提夹持不足 2，掉出货架 2，后方扫碰、非手指接触各 1 |
+| [axpitch_2332](../../nero3020/axpitch_2332.py) | 2/10 | 合爪不足 4，掉出货架 2，后方扫碰、后方间隙不足各 1 |
+
+`axpitch_2332` 收窄了反向抓取的角度搜索范围，调整了反向抓取偏移。通过数从上一版的 1 次增至 2 次，仍有 4 次合爪时夹持不足。`axsoft_2241` 仍是这组测试中通过数最高的版本。
+
+[逐次记录](external.csv) 包括全部 13 个版本的 130 次回放。[源码校验值](external_sources.json) 标识每次实验使用的脚本。上表四份脚本与[规划输入](../../nero3020/test213.json) 一并收录。在仓库根目录运行 `python tools/verify_progress.py` 可核对场景、规划源码、脚本校验值和每组种子。
+
+重新运行物理回放时，在 Linux 仿真环境把 [vsolve33](../../nero3020_standby/vsolve33) 复制或链接到 `nero3020/vsolve33`，配齐 `palm.npy`、`finger29.npz`、`profiles/m10.npz` 和货架资产。完成场景检查并生成相应的 `checks/<run>/passed.json`。以 `r01` 为例，在没有同名实验输出的工作目录中运行 `python nero3020/axsoft_2241.py r01`。
