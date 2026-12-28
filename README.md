@@ -49,3 +49,5 @@ python reports/pick/view10.py
 基础权重的 27 款商品未提供动作示教，但定位模块使用了它们的标准视图、槽位和深度几何信息。评测反映整套系统在新包装上的迁移表现。抓取后的抬升、转向、保夹和松开由控制器参与。原始 108 单的消融只关闭动作残差，保留视觉定位、几何估计和保护逻辑。报告将这个对照与扩大扰动后的重复测试分开统计。
 
 提交与审核约定见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+[旧技能迁移与训练来源](docs/transfer.md) · [视觉扶正验收](reports/upright/README.md) · [抓取交接对照](reports/pick/README.md)
