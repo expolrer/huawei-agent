@@ -1,0 +1,39 @@
+{
+  "base": [
+    "shelf161",
+    "shelf162",
+    "shelf163"
+  ],
+  "overrides": {
+    "1": [
+      "clear171",
+      "clear172",
+      "clear173"
+    ],
+    "5": [
+      "test193",
+      "test194",
+      "test195"
+    ],
+    "10": [
+      "test213",
+      "test214",
+      "test215"
+    ],
+    "24": [
+      "clear171",
+      "clear172",
+      "clear173"
+    ],
+    "32": [
+      "clear171",
+      "clear172",
+      "clear173"
+    ],
+    "34": [
+      "fix208",
+      "fix209",
+      "fix210"
+    ]
+  }
+}

@@ -10,16 +10,25 @@ OpenNero 双臂货架仿真实验。货架上有 36 款商品，每款按前、�
 
 本仓库用于仿真与评测。原始采集数据、权重、实物重建网格、机器人资产和运行环境单独管理。
 
+## 实验结果
+
+抓取交接完成 1,080 对同场景测试。基础策略用 270 条示教，微调再加入 540 条。首试成功率从 80.74% 升至 81.85%，允许重试后从 92.96% 升至 94.63%。原 9 款最终多成功 21 单，追加 27 款少成功 3 单。详见[分组结果和控制器对照](reports/pick/README.md)。
+
+传统视觉扶正在新货架上固定参数测试 216 次，通过 211 次，32 款双向全部通过。调整 6 款参数后，按商品合并未改动的 30 款和复测的 6 款，得到 216/216，其中 213 次无需重置初态。见[扶正验收记录](reports/upright/README.md)。
+
 ## 查看结果
 
 在仓库根目录执行以下命令即可核对汇总和生成中文报告。该步骤只使用 Python 3.11 标准库，不需要显卡。
 
 ```bash
-python tools/verify.py
+python tools/verify.py --complete
 python reports/pick/view10.py
+python reports/pick/compare.py
+python reports/upright/verify.py --whole-shelf
+python reports/upright/verify.py --require-pass
 ```
 
-打开 [抓取交接报告](reports/pick/results.html) 的本地副本，或直接查看 [按商品和货架位置统计](reports/pick/per_item_10.csv)、[逐单记录](reports/pick/orders.csv) 与 [权重哈希及实验摘要](reports/pick/stats.json)。`python tools/verify.py --complete` 额外要求 1,080 对场景全部完成。
+打开 [抓取交接报告](reports/pick/results.html) 的本地副本，或直接查看 [按商品和货架位置统计](reports/pick/per_item_10.csv)、[逐单记录](reports/pick/orders.csv) 与 [权重哈希及实验摘要](reports/pick/stats.json)。
 
 首试率以全部订单为分母。重试挽回率只统计实际进入重试的订单。安全检查中止且没有重试的订单计入最终失败。基础与微调使用相同种子，按商品和排分别重复 10 次。每组 10 次中随机选 2 次注入抓空、滑脱或分布外位置，每种异常共 72 次。
 

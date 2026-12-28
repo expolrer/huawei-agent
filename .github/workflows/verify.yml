@@ -14,9 +14,11 @@ jobs:
           python3 -m compileall -q .
           git ls-files -z '*.sh' | xargs -0 -n1 bash -n
       - name: Check split, seeds, paired trials and retry totals
-        run: python3 tools/verify.py
+        run: python3 tools/verify.py --complete
       - name: Reproduce tables from recorded outcomes
         run: |
           python3 reports/pick/view10.py
           python3 reports/pick/compare.py
-          git diff --exit-code -- reports/pick
+          python3 reports/upright/verify.py --whole-shelf
+          python3 reports/upright/verify.py --require-pass
+          git diff --exit-code -- reports
